@@ -5,7 +5,7 @@ title: 台灣書釋宣言
 
 # 台灣書釋宣言
 
-**Taiwan Shu-Shi Manifesto** ｜ v0.1（草創）
+**Taiwan Shu-Shi Manifesto** ｜ v0.1（初稿）
 
 > 一個會長大、會演化的文化宣言。
 > 這裡是它的官方版本庫——最新版本永遠在這裡。
