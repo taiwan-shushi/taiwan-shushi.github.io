@@ -31,7 +31,7 @@ taiwan-shushi.github.io/
 ├── CONTRIBUTING.md   # 如何參與
 ├── CHANGELOG.md      # 版本歷史
 ├── LICENSE           # CC BY-SA 4.0
-├── AI_AGENT/         # 共同發起人 AI Agent 設定（沈音、王午…）
+├── AI_AGENT/         # 共同發起人 AI Agent 設定（沈音）
 ├── images/           # 圖像（含 QR Code）
 ├── fonts/            # 字型
 ├── examples/         # 書寫與書法範例
