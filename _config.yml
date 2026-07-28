@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────
+# GitHub Pages (Jekyll) 設定
+# 台灣書釋宣言 Taiwan Shu-Shi Manifesto
+# ─────────────────────────────────────────────
+
+title: 台灣書釋宣言
+subtitle: Taiwan Shu-Shi Manifesto
+description: >-
+  一個持續演化的文化宣言與書寫系統。
+  Taiwan Shu-Shi Project —— 文化理念的開源版本庫。
+lang: zh-Hant
+timezone: Asia/Taipei
+
+# GitHub Pages 預設支援的主題，無需額外安裝或建置
+theme: minima
+minima:
+  skin: auto
+
+# 上方導覽列（依序顯示）
+header_pages:
+  - Manifest.md
+  - 注音書釋.md
+  - STYLE_GUIDE.md
+  - CONTRIBUTORS.md
+  - CHANGELOG.md
+
+# 讓所有 Markdown 自動套用頁面版型，內容檔不需各自寫 front matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+# 不發布為網頁的檔案／資料夾
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - LICENSE
+  - .gitignore
+  - AI_AGENT
+  - releases
+  - Gemfile
+  - Gemfile.lock
+  - vendor
